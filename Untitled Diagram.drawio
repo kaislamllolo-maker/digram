@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0" version="29.2.9">
+  <diagram name="Page-1" id="rFAp4FyfCsaETDfZWCfH">
+    <mxGraphModel dx="1628" dy="466" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="90" x="-580" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="If number is 2,4,6,8,0" vertex="1">
+          <mxGeometry height="30" width="60" x="-565" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="90" x="-320" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-6" edge="1" parent="1" source="6lFL-dBpj6vTLeNWUrhk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-330" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="if number is 1,3,5,7,9" vertex="1">
+          <mxGeometry height="30" width="60" x="-305" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-5" edge="1" parent="1" source="6lFL-dBpj6vTLeNWUrhk-7" style="shape=link;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <mxPoint x="-490" y="109.5" as="sourcePoint" />
+            <mxPoint x="-310" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-8" edge="1" parent="1" style="shape=link;html=1;rounded=0;" target="6lFL-dBpj6vTLeNWUrhk-7" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <mxPoint x="-490" y="109.5" as="sourcePoint" />
+            <mxPoint x="-310" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-7" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeWidth=2;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="100" x="-450" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-9" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="-575" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-10" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="-590" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="divide by 2 and if remainder is 0" vertex="1">
+          <mxGeometry height="30" width="60" x="-570" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-12" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="-570" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="-590" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="-290" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Even" vertex="1">
+          <mxGeometry height="30" width="60" x="-570" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-16" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="-310" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-17" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="-325" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="-290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="divide by 2 and if remainder is something else expect 0" vertex="1">
+          <mxGeometry height="30" width="60" x="-300" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-20" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=1;dx=54;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="-310" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="6lFL-dBpj6vTLeNWUrhk-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="odd" vertex="1">
+          <mxGeometry height="60" width="120" x="-335" y="425" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
